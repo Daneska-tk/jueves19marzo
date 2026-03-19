@@ -1,0 +1,77 @@
+@media screen and (width>=400px)
+{
+}
+@media screen and (width<400px)
+{
+    body{
+        background-color: yellow;
+    }
+    .contenedor{
+        background-color: royalblue;
+        padding: 5px;
+        display: grid;
+        grid-gap:5px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 4fr 4fr 1fr;
+        grid-template-areas: "titulo titulo"
+                             "menu1 menu1"
+                             "menu2 menu2"
+                             "cont1 cont2"
+                             "cont3 cont4"
+                             "footer footer";
+    }
+    .titulo{
+        background-color: antiquewhite;
+        grid-area: titulo;
+    }
+    .menu1{
+        background-color: antiquewhite;
+        grid-area: menu1;
+    }
+    .menu2{
+        background-color: antiquewhite;
+        grid-area: menu2;
+    }
+    .cont1{
+        background-color: antiquewhite;
+        grid-area: cont1;
+    }
+    .cont2{
+        background-color: antiquewhite;
+        grid-area: cont2;
+    }
+    .cont3{
+        background-color: antiquewhite;
+        grid-area: cont3;
+    }
+    .cont4{
+        background-color: antiquewhite;
+        grid-area: cont4;
+    }
+    .footer{
+        background-color: antiquewhite;
+        grid-area: footer;
+    }
+}
+@media screen and (width<400px)
+{
+    body{
+        background-color:yellow;
+    }
+
+}
+@media screen and (width<300px)
+{
+    body{
+        background-color: greenyellow;
+    }
+}
+
+.tabla{
+    border: 1px;
+    border-color: red;
+}
+.img{
+    width: 50px;
+    height: 50px;
+}
